@@ -1,4 +1,4 @@
-import fitz  # PyMuPDF
+import pdfplumber
 from openai import OpenAI
 import json
 import os
@@ -23,13 +23,13 @@ client = OpenAI(
 def extract_pdf_data(doc, start_page, end_page):
     extracted_data = []
     for page_num in range(start_page, end_page):
-        page = doc[page_num]
-        blocks = page.get_text("blocks")
+        page = doc.pages[page_num]
+        words = page.extract_words()
         page_content = []
-        for b in blocks:
+        for w in words:
             page_content.append({
-                "bbox": [round(b[0], 2), round(b[1], 2), round(b[2], 2), round(b[3], 2)],
-                "text": b[4].strip()
+                "bbox": [round(w.get('x0', 0), 2), round(w.get('top', 0), 2), round(w.get('x1', 0), 2), round(w.get('bottom', 0), 2)],
+                "text": w.get('text', '').strip()
             })
         extracted_data.append({
             "page": page_num + 1,
@@ -49,8 +49,8 @@ def main():
         print("Error: DEEPSEEK_API_KEY not found in environment.")
         return
 
-    doc = fitz.open(PDF_PATH)
-    total_pages = len(doc)
+    doc = pdfplumber.open(PDF_PATH)
+    total_pages = len(doc.pages)
     labels = get_labels(LABEL_FILE)
     
     total_metrics = {

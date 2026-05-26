@@ -1,4 +1,4 @@
-import fitz  # PyMuPDF
+import pdfplumber
 from openai import OpenAI
 import json
 import os
@@ -20,19 +20,18 @@ client = OpenAI(
 )
 
 def extract_pdf_data(path, num_pages):
-    doc = fitz.open(path)
+    doc = pdfplumber.open(path)
     extracted_data = []
-    
-    for page_num in range(min(num_pages, len(doc))):
-        page = doc[page_num]
-        # Get blocks of text with their coordinates and content
-        blocks = page.get_text("blocks")
+
+    for page_num in range(min(num_pages, len(doc.pages))):
+        page = doc.pages[page_num]
+        # Extract words with coordinates
+        words = page.extract_words()
         page_content = []
-        for b in blocks:
-            # b = (x0, y0, x1, y1, "text", block_no, block_type)
+        for w in words:
             page_content.append({
-                "bbox": [round(b[0], 2), round(b[1], 2), round(b[2], 2), round(b[3], 2)],
-                "text": b[4].strip()
+                "bbox": [round(w.get('x0', 0), 2), round(w.get('top', 0), 2), round(w.get('x1', 0), 2), round(w.get('bottom', 0), 2)],
+                "text": w.get('text', '').strip()
             })
         extracted_data.append({
             "page": page_num + 1,

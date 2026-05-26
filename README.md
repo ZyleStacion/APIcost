@@ -12,7 +12,7 @@ This project investigates the effectiveness and cost-efficiency of using models 
 - **APIs**: DeepSeek V4 (via OpenAI-compatible client)
 - **Libraries**:
   - `openai`: For interacting with the DeepSeek API.
-  - `PyMuPDF` (fitz): For PDF text and block extraction.
+  - `pdfplumber`: For PDF text and block extraction.
   - `python-dotenv`: For managing environment variables.
 
 ## 📂 Project Structure
@@ -31,7 +31,7 @@ This project investigates the effectiveness and cost-efficiency of using models 
 Ensure you have Python 3.x installed. You can install the required dependencies using pip:
 
 ```bash
-pip install openai pymupdf python-dotenv
+pip install openai pdfplumber python-dotenv
 ```
 
 ### Configuration
