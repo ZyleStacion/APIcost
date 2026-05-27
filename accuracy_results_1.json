@@ -1,0 +1,1364 @@
+{
+  "predictions_file": "BailAct_DeepseekOutput.json",
+  "reference_file": "ResidentialTenancyDatabases_FinalReport.json",
+  "result": {
+    "comparison_method": "page_ordered_reference_segments",
+    "prediction_count": 3319,
+    "reference_count": 453,
+    "page_count": 66,
+    "compared_count": 453,
+    "extra_predictions": 2866,
+    "missing_predictions": 0,
+    "label_accuracy": 0.1456953642384106,
+    "bbox_match_rate_0_5": 0.0,
+    "exact_match_rate": 0.0,
+    "mean_iou": 0.0018856070635273673,
+    "median_iou": 0.0,
+    "label_matches": 66,
+    "bbox_matches_0_5": 0,
+    "exact_matches": 0,
+    "page_stats": [
+      {
+        "page_index": 0,
+        "reference_count": 1,
+        "prediction_count": 1,
+        "compared_count": 1,
+        "label_accuracy": 1.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.34016054291760317
+      },
+      {
+        "page_index": 1,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.022942925761283876
+      },
+      {
+        "page_index": 2,
+        "reference_count": 1,
+        "prediction_count": 1,
+        "compared_count": 1,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.2104016066194462
+      },
+      {
+        "page_index": 3,
+        "reference_count": 1,
+        "prediction_count": 1,
+        "compared_count": 1,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.004250469456601056
+      },
+      {
+        "page_index": 4,
+        "reference_count": 5,
+        "prediction_count": 5,
+        "compared_count": 5,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 5,
+        "reference_count": 5,
+        "prediction_count": 5,
+        "compared_count": 5,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.007701544701262502
+      },
+      {
+        "page_index": 6,
+        "reference_count": 3,
+        "prediction_count": 3,
+        "compared_count": 3,
+        "label_accuracy": 0.3333333333333333,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 7,
+        "reference_count": 4,
+        "prediction_count": 4,
+        "compared_count": 4,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 8,
+        "reference_count": 14,
+        "prediction_count": 14,
+        "compared_count": 14,
+        "label_accuracy": 0.42857142857142855,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 9,
+        "reference_count": 11,
+        "prediction_count": 11,
+        "compared_count": 11,
+        "label_accuracy": 0.45454545454545453,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 10,
+        "reference_count": 13,
+        "prediction_count": 13,
+        "compared_count": 13,
+        "label_accuracy": 0.38461538461538464,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0007326719560831068
+      },
+      {
+        "page_index": 11,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.25,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 12,
+        "reference_count": 9,
+        "prediction_count": 9,
+        "compared_count": 9,
+        "label_accuracy": 0.4444444444444444,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 13,
+        "reference_count": 12,
+        "prediction_count": 12,
+        "compared_count": 12,
+        "label_accuracy": 0.4166666666666667,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 14,
+        "reference_count": 10,
+        "prediction_count": 10,
+        "compared_count": 10,
+        "label_accuracy": 0.3,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00013112607892278602
+      },
+      {
+        "page_index": 15,
+        "reference_count": 11,
+        "prediction_count": 11,
+        "compared_count": 11,
+        "label_accuracy": 0.36363636363636365,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0003458815410263937
+      },
+      {
+        "page_index": 16,
+        "reference_count": 11,
+        "prediction_count": 11,
+        "compared_count": 11,
+        "label_accuracy": 0.5454545454545454,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0002544678883607527
+      },
+      {
+        "page_index": 17,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.42857142857142855,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 6.77804189078995e-05
+      },
+      {
+        "page_index": 18,
+        "reference_count": 9,
+        "prediction_count": 9,
+        "compared_count": 9,
+        "label_accuracy": 0.5555555555555556,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 9.058789810193205e-05
+      },
+      {
+        "page_index": 19,
+        "reference_count": 4,
+        "prediction_count": 4,
+        "compared_count": 4,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 2.5193979358774637e-05
+      },
+      {
+        "page_index": 20,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.125,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 21,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.16666666666666666,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 22,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.25,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 5.301880448838568e-05
+      },
+      {
+        "page_index": 23,
+        "reference_count": 2,
+        "prediction_count": 2,
+        "compared_count": 2,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 24,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.14285714285714285,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0005329911073976062
+      },
+      {
+        "page_index": 25,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00013449488234673363
+      },
+      {
+        "page_index": 26,
+        "reference_count": 9,
+        "prediction_count": 9,
+        "compared_count": 9,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 6.580685339140611e-05
+      },
+      {
+        "page_index": 27,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 28,
+        "reference_count": 9,
+        "prediction_count": 9,
+        "compared_count": 9,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 8.35182401571097e-05
+      },
+      {
+        "page_index": 29,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 30,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0002492523837476335
+      },
+      {
+        "page_index": 31,
+        "reference_count": 10,
+        "prediction_count": 10,
+        "compared_count": 10,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0011296037411913716
+      },
+      {
+        "page_index": 32,
+        "reference_count": 4,
+        "prediction_count": 4,
+        "compared_count": 4,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00017036354408173096
+      },
+      {
+        "page_index": 33,
+        "reference_count": 2,
+        "prediction_count": 2,
+        "compared_count": 2,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 34,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00018264292072459057
+      },
+      {
+        "page_index": 35,
+        "reference_count": 5,
+        "prediction_count": 5,
+        "compared_count": 5,
+        "label_accuracy": 0.2,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 36,
+        "reference_count": 8,
+        "prediction_count": 8,
+        "compared_count": 8,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00010377691423291106
+      },
+      {
+        "page_index": 37,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00016799347453159253
+      },
+      {
+        "page_index": 38,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 39,
+        "reference_count": 11,
+        "prediction_count": 11,
+        "compared_count": 11,
+        "label_accuracy": 0.09090909090909091,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0014711859828297888
+      },
+      {
+        "page_index": 40,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 2.607401171610681e-08
+      },
+      {
+        "page_index": 41,
+        "reference_count": 2,
+        "prediction_count": 2,
+        "compared_count": 2,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 42,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0004493688282642905
+      },
+      {
+        "page_index": 43,
+        "reference_count": 14,
+        "prediction_count": 14,
+        "compared_count": 14,
+        "label_accuracy": 0.14285714285714285,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00010066786589711713
+      },
+      {
+        "page_index": 44,
+        "reference_count": 5,
+        "prediction_count": 5,
+        "compared_count": 5,
+        "label_accuracy": 0.2,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 7.843603982720016e-05
+      },
+      {
+        "page_index": 45,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.16666666666666666,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 46,
+        "reference_count": 10,
+        "prediction_count": 10,
+        "compared_count": 10,
+        "label_accuracy": 0.2,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 9.476595112901706e-05
+      },
+      {
+        "page_index": 47,
+        "reference_count": 10,
+        "prediction_count": 10,
+        "compared_count": 10,
+        "label_accuracy": 0.2,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 48,
+        "reference_count": 9,
+        "prediction_count": 9,
+        "compared_count": 9,
+        "label_accuracy": 0.1111111111111111,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 9.99305315106153e-05
+      },
+      {
+        "page_index": 49,
+        "reference_count": 2,
+        "prediction_count": 2,
+        "compared_count": 2,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 50,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 51,
+        "reference_count": 5,
+        "prediction_count": 5,
+        "compared_count": 5,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 2.5251744788028206e-05
+      },
+      {
+        "page_index": 52,
+        "reference_count": 12,
+        "prediction_count": 12,
+        "compared_count": 12,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00024200149269221476
+      },
+      {
+        "page_index": 53,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 54,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 4.011519520411732e-05
+      },
+      {
+        "page_index": 55,
+        "reference_count": 6,
+        "prediction_count": 6,
+        "compared_count": 6,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 6.43041122646096e-05
+      },
+      {
+        "page_index": 56,
+        "reference_count": 10,
+        "prediction_count": 10,
+        "compared_count": 10,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 57,
+        "reference_count": 7,
+        "prediction_count": 7,
+        "compared_count": 7,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0
+      },
+      {
+        "page_index": 58,
+        "reference_count": 9,
+        "prediction_count": 9,
+        "compared_count": 9,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 1.8390055978556546e-05
+      },
+      {
+        "page_index": 59,
+        "reference_count": 10,
+        "prediction_count": 10,
+        "compared_count": 10,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0006433867676503442
+      },
+      {
+        "page_index": 60,
+        "reference_count": 4,
+        "prediction_count": 4,
+        "compared_count": 4,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 6.385408613422573e-05
+      },
+      {
+        "page_index": 61,
+        "reference_count": 3,
+        "prediction_count": 3,
+        "compared_count": 3,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 4.7443660935936284e-05
+      },
+      {
+        "page_index": 62,
+        "reference_count": 3,
+        "prediction_count": 3,
+        "compared_count": 3,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 5.017083683399595e-05
+      },
+      {
+        "page_index": 63,
+        "reference_count": 3,
+        "prediction_count": 3,
+        "compared_count": 3,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.00014511194291976455
+      },
+      {
+        "page_index": 64,
+        "reference_count": 3,
+        "prediction_count": 3,
+        "compared_count": 3,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 4.502781865078743e-05
+      },
+      {
+        "page_index": 65,
+        "reference_count": 3,
+        "prediction_count": 3,
+        "compared_count": 3,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "exact_match_rate": 0.0,
+        "mean_iou": 0.0001008430108508153
+      }
+    ],
+    "per_label": {
+      "Author": {
+        "count": 3,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0026687611600023885
+      },
+      "Cover_Page": {
+        "count": 2,
+        "label_accuracy": 0.5,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.17008027145880159
+      },
+      "Figure_Image": {
+        "count": 2,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.00012770817226845146
+      },
+      "Footnote_Text": {
+        "count": 37,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0
+      },
+      "H1_Heading": {
+        "count": 27,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0007506054996124635
+      },
+      "H2_Subheading": {
+        "count": 73,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0003601046926819854
+      },
+      "H3_Stylistic": {
+        "count": 5,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0
+      },
+      "List_Item": {
+        "count": 66,
+        "label_accuracy": 0.9848484848484849,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 5.9421242293333455e-06
+      },
+      "Page_Number": {
+        "count": 58,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0006639262673502158
+      },
+      "Paragraph_Text": {
+        "count": 105,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0018083367830140844
+      },
+      "Running_Header_Footer": {
+        "count": 1,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0
+      },
+      "Specific_Front_Matter": {
+        "count": 1,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0
+      },
+      "Table": {
+        "count": 1,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.00014233098280780885
+      },
+      "Table_of_Contents": {
+        "count": 2,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.10732603803802364
+      },
+      "Title_Block": {
+        "count": 1,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0
+      },
+      "header": {
+        "count": 47,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.00020265394529958274
+      },
+      "table-block": {
+        "count": 22,
+        "label_accuracy": 0.0,
+        "bbox_match_rate_0_5": 0.0,
+        "mean_iou": 0.0002776980713893564
+      }
+    },
+    "mismatches": [
+      {
+        "page_index": 1,
+        "index_on_page": 0,
+        "prediction_labels": [
+          "Specific_Front_Matter"
+        ],
+        "reference_labels": [
+          "Author"
+        ],
+        "prediction_box": {
+          "x": 2.2862903225806455,
+          "y": 11.306552706552706,
+          "width": 15.201612903225806,
+          "height": 29.53675213675214
+        },
+        "reference_box": {
+          "x": 15.624421317728974,
+          "y": 11.701845800582882,
+          "width": 40.93598385244991,
+          "height": 2.318290205775856
+        },
+        "iou": 0.008006283480007165
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 1,
+        "prediction_labels": [
+          "Specific_Front_Matter"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 24.15564516129032,
+          "y": 27.137321937321936,
+          "width": 18.260483870967743,
+          "height": 16.79145299145299
+        },
+        "reference_box": {
+          "x": 15.624421317728974,
+          "y": 14.35132032146957,
+          "width": 67.65374430576645,
+          "height": 17.221584385763485
+        },
+        "iou": 0.05823988513268631
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 2,
+        "prediction_labels": [
+          "Table_of_Contents"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 2.2862903225806455,
+          "y": 5.816524216524217,
+          "width": 37.916935483870965,
+          "height": 40.634188034188035
+        },
+        "reference_box": {
+          "x": 15.311932891374392,
+          "y": 33.44961582619447,
+          "width": 29.06142365097589,
+          "height": 4.857369954958926
+        },
+        "iou": 0.07745534049721989
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 3,
+        "prediction_labels": [
+          "Specific_Front_Matter"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 3.4290322580645163,
+          "y": 5.7623931623931615,
+          "width": 37.37096774193549,
+          "height": 39.20797720797721
+        },
+        "reference_box": {
+          "x": 14.999444465019812,
+          "y": 42.61238187759427,
+          "width": 29.217667864153178,
+          "height": 4.195001324737262
+        },
+        "iou": 0.03984189698035763
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 4,
+        "prediction_labels": [
+          "Specific_Front_Matter"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 2.2862903225806455,
+          "y": 5.816524216524217,
+          "width": 42.13306451612904,
+          "height": 40.63988603988604
+        },
+        "reference_box": {
+          "x": 15.311932891374392,
+          "y": 47.4697518325532,
+          "width": 17.499351875856455,
+          "height": 4.195001324737262
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 5,
+        "prediction_labels": [
+          "Specific_Front_Matter"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 3.4669354838709676,
+          "y": 5.816524216524217,
+          "width": 38.306451612903224,
+          "height": 40.12706552706553
+        },
+        "reference_box": {
+          "x": 15.155688678197102,
+          "y": 52.327121787512134,
+          "width": 46.092042887300465,
+          "height": 4.415790868144484
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 6,
+        "prediction_labels": [
+          "Executive_Summary"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 6.858064516129033,
+          "y": 5.816524216524217,
+          "width": 37.64677419354839,
+          "height": 40.62678062678063
+        },
+        "reference_box": {
+          "x": 15.155688678197102,
+          "y": 57.40528128587828,
+          "width": 6.718501166623458,
+          "height": 2.1195797009338833
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 1,
+        "index_on_page": 7,
+        "prediction_labels": [
+          "Executive_Summary"
+        ],
+        "reference_labels": [
+          "List_Item"
+        ],
+        "prediction_box": {
+          "x": 3.4290322580645163,
+          "y": 8.883760683760682,
+          "width": 39.81612903225807,
+          "height": 37.573219373219366
+        },
+        "reference_box": {
+          "x": 14.522899614829083,
+          "y": 61.56716417910447,
+          "width": 26.66932474723158,
+          "height": 10.634328358208954
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 2,
+        "index_on_page": 0,
+        "prediction_labels": [
+          "Executive_Summary"
+        ],
+        "reference_labels": [
+          "Table_of_Contents"
+        ],
+        "prediction_box": {
+          "x": 6.858064516129033,
+          "y": 5.816524216524217,
+          "width": 35.880645161290325,
+          "height": 40.64045584045584
+        },
+        "reference_box": {
+          "x": 2.376474482426577,
+          "y": 8.582089552238806,
+          "width": 86.08118680789602,
+          "height": 73.88059701492537
+        },
+        "iou": 0.2104016066194462
+      },
+      {
+        "page_index": 3,
+        "index_on_page": 0,
+        "prediction_labels": [
+          "H1_Heading"
+        ],
+        "reference_labels": [
+          "Table_of_Contents"
+        ],
+        "prediction_box": {
+          "x": 3.4290322580645163,
+          "y": 5.816524216524217,
+          "width": 14.845161290322581,
+          "height": 1.3675213675213675
+        },
+        "reference_box": {
+          "x": 6.865370727010111,
+          "y": 6.156716417910448,
+          "width": 73.67070895522389,
+          "height": 37.3134328358209
+        },
+        "iou": 0.004250469456601056
+      },
+      {
+        "page_index": 4,
+        "index_on_page": 0,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "H1_Heading"
+        ],
+        "prediction_box": {
+          "x": 3.4290322580645163,
+          "y": 8.883760683760682,
+          "width": 0.5741935483870968,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.881800518901532,
+          "y": 13.71495783968451,
+          "width": 12.352511514701188,
+          "height": 2.9092334811452023
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 4,
+        "index_on_page": 1,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 4.880645161290323,
+          "y": 8.883760683760682,
+          "width": 1.0709677419354837,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.440639393376488,
+          "y": 22.858263066140854,
+          "width": 68.96818929041497,
+          "height": 28.157224049655323
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 4,
+        "index_on_page": 2,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 6.125,
+          "y": 8.883760683760682,
+          "width": 1.020967741935484,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 14.999478267851446,
+          "y": 59.639286363476586,
+          "width": 20.440465482660308,
+          "height": 2.2858263066140907
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 4,
+        "index_on_page": 3,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Figure_Image"
+        ],
+        "prediction_box": {
+          "x": 7.32016129032258,
+          "y": 8.883760683760682,
+          "width": 0.9919354838709679,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.587693101884836,
+          "y": 53.19741222665506,
+          "width": 24.11680819536899,
+          "height": 5.298960983514476
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 4,
+        "index_on_page": 4,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Page_Number"
+        ],
+        "prediction_box": {
+          "x": 8.486290322580645,
+          "y": 8.883760683760682,
+          "width": 1.5290322580645161,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 82.15218926784952,
+          "y": 8.52308456500569,
+          "width": 2.9340067595660457,
+          "height": 1.8291444856017645
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 5,
+        "index_on_page": 0,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "H1_Heading"
+        ],
+        "prediction_box": {
+          "x": 10.188709677419356,
+          "y": 8.883760683760682,
+          "width": 1.9370967741935485,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 14.258846894559463,
+          "y": 12.87313432835821,
+          "width": 22.97258666345691,
+          "height": 3.9179104477611926
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 5,
+        "index_on_page": 1,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "H1_Heading"
+        ],
+        "prediction_box": {
+          "x": 12.299193548387095,
+          "y": 8.883760683760682,
+          "width": 0.7306451612903225,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.315057775637941,
+          "y": 31.343283582089555,
+          "width": 35.64711723639866,
+          "height": 2.4253731343283533
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 5,
+        "index_on_page": 2,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Author"
+        ],
+        "prediction_box": {
+          "x": 13.204032258064515,
+          "y": 8.883760683760682,
+          "width": 2.670967741935484,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.051005055368321,
+          "y": 21.082089552238806,
+          "width": 49.11380597014926,
+          "height": 9.701492537313431
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 5,
+        "index_on_page": 3,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Author"
+        ],
+        "prediction_box": {
+          "x": 16.049193548387098,
+          "y": 8.883760683760682,
+          "width": 1.0701612903225806,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.051005055368321,
+          "y": 33.95522388059701,
+          "width": 66.54128550794415,
+          "height": 46.082089552238806
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 5,
+        "index_on_page": 4,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Page_Number"
+        ],
+        "prediction_box": {
+          "x": 17.293548387096774,
+          "y": 8.883760683760682,
+          "width": 0.9919354838709679,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 14.979421790733936,
+          "y": 8.25765188601619,
+          "width": 4.773661889354768,
+          "height": 2.675013991244681
+        },
+        "iou": 0.03850772350631251
+      },
+      {
+        "page_index": 6,
+        "index_on_page": 1,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "H1_Heading"
+        ],
+        "prediction_box": {
+          "x": 19.743548387096773,
+          "y": 8.883760683760682,
+          "width": 0.6411290322580645,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 12.938583293211364,
+          "y": 12.686567164179104,
+          "width": 26.40527202696196,
+          "height": 5.597014925373136
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 6,
+        "index_on_page": 2,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Page_Number"
+        ],
+        "prediction_box": {
+          "x": 24.45967741935484,
+          "y": 8.883760683760682,
+          "width": 0.3508064516129032,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 78.95176336061628,
+          "y": 7.462686567164178,
+          "width": 8.185634328358205,
+          "height": 5.223880597014926
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 7,
+        "index_on_page": 0,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "H1_Heading"
+        ],
+        "prediction_box": {
+          "x": 25.259677419354844,
+          "y": 8.883760683760682,
+          "width": 1.9233870967741935,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 15.051005055368321,
+          "y": 12.87313432835821,
+          "width": 26.40527202696196,
+          "height": 5.037313432835818
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 7,
+        "index_on_page": 1,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Paragraph_Text"
+        ],
+        "prediction_box": {
+          "x": 27.356451612903225,
+          "y": 8.883760683760682,
+          "width": 0.9540322580645161,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 14.258846894559463,
+          "y": 22.01492537313433,
+          "width": 73.40665623495426,
+          "height": 38.992537313432834
+        },
+        "iou": 0.0
+      },
+      {
+        "page_index": 7,
+        "index_on_page": 2,
+        "prediction_labels": [
+          "List_Item"
+        ],
+        "reference_labels": [
+          "Running_Header_Footer"
+        ],
+        "prediction_box": {
+          "x": 28.48467741935484,
+          "y": 8.883760683760682,
+          "width": 1.6999999999999997,
+          "height": 0.4957264957264957
+        },
+        "reference_box": {
+          "x": 14.522899614829083,
+          "y": 76.30597014925374,
+          "width": 41.720329802599906,
+          "height": 5.037313432835816
+        },
+        "iou": 0.0
+      }
+    ]
+  }
+}

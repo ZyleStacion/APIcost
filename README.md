@@ -45,13 +45,17 @@ DEEPSEEK_API_KEY=your_api_key_here
 ### Running the Analysis
 
 #### Full PDF Analysis
-To process the "Review of the Bail Act" report and generate a cost/token report:
+
+To process the "Review of the Bail Act" report and generate a performance report:
+
 ```bash
 python full_report_tokens.py
 ```
 
 #### Basic API Test
+
 To run a simple extraction test on a text snippet:
+
 ```bash
 python test_deepseek.py
 ```
